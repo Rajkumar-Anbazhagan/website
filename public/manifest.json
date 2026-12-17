@@ -1,0 +1,16 @@
+{
+  "name": "TSI — TPF Software",
+  "short_name": "TSI",
+  "description": "Mission-critical technology for Aviation, Banking, and Lending enterprises.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0A1F44",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ],
+  "categories": ["business", "productivity"],
+  "lang": "en-US"
+}
